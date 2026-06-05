@@ -1,0 +1,6 @@
+{
+  "name": "TTT",
+  "description": "A modern, highly polished Tic-Tac-Toe web application featuring single player, local two player, and tournament modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
